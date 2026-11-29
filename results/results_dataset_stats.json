@@ -1,0 +1,39 @@
+{
+ "twitter_raw_rows": 31962,
+ "twitter_columns": [
+  "id",
+  "label",
+  "tweet"
+ ],
+ "twitter_missing": 0,
+ "twitter_dup_tweets": 2432,
+ "twitter_pos": 2242,
+ "twitter_dedup": {
+  "empty": 38,
+  "conflicting_rows": 14,
+  "duplicates": 3746,
+  "final": 28164,
+  "final_pos": 1829
+ },
+ "wiki_comments": 115864,
+ "wiki_annotations": 1365217,
+ "wiki_columns_comments": [
+  "rev_id",
+  "comment",
+  "year",
+  "logged_in",
+  "ns",
+  "sample",
+  "split"
+ ],
+ "wiki_missing": 0,
+ "wiki_pos": 13590,
+ "wiki_dup_comments": 159,
+ "wiki_dedup": {
+  "empty": 110,
+  "conflicting_rows": 186,
+  "duplicates": 1760,
+  "final": 113808,
+  "final_pos": 13293
+ }
+}

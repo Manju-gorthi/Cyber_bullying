@@ -1,0 +1,46 @@
+{
+ "twitter": {
+  "acc": 0.9569230769230769,
+  "f1": 0.5787037037037037,
+  "examples": [
+   [
+    "women are too stupid to drive and should just stay at home",
+    0
+   ],
+   [
+    "had a lovely weekend with my family at the beach",
+    0
+   ],
+   [
+    "those people are inferior and do not belong in our country",
+    0
+   ],
+   [
+    "so excited for the new season of my favourite show",
+    0
+   ]
+  ]
+ },
+ "wikipedia": {
+  "acc": 0.9460211463550362,
+  "f1": 0.7400197489067569,
+  "examples": [
+   [
+    "You are a complete idiot and nobody wants your edits here.",
+    1
+   ],
+   [
+    "Thanks for fixing the citation, the article reads much better now.",
+    0
+   ],
+   [
+    "Stop editing this page, you pathetic loser.",
+    1
+   ],
+   [
+    "I think the second paragraph needs a better source.",
+    0
+   ]
+  ]
+ }
+}

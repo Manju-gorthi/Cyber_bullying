@@ -1,0 +1,42 @@
+{
+ "twitter": {
+  "test": 9589,
+  "overlap": 1391,
+  "overlap_pct": 14.506205026592973,
+  "TF-IDF|SVM": {
+   "acc_all": 96.12055480237773,
+   "acc_nonoverlap": 95.66967553061723,
+   "f1_nonoverlap": 57.88849347568209
+  },
+  "TF-IDF|RF": {
+   "acc_all": 96.12055480237773,
+   "acc_nonoverlap": 95.49890217126128,
+   "f1_nonoverlap": 53.2319391634981
+  },
+  "TF-IDF|DNN": {
+   "acc_all": 95.72426738971738,
+   "acc_nonoverlap": 95.19394974383995,
+   "f1_nonoverlap": 55.73033707865168
+  }
+ },
+ "wikipedia": {
+  "test": 34760,
+  "overlap": 677,
+  "overlap_pct": 1.9476409666283083,
+  "TF-IDF|SVM": {
+   "acc_all": 94.60299194476409,
+   "acc_nonoverlap": 94.56620602646481,
+   "f1_nonoverlap": 73.38315607933315
+  },
+  "TF-IDF|RF": {
+   "acc_all": 94.25489067894132,
+   "acc_nonoverlap": 94.21412434351436,
+   "f1_nonoverlap": 72.35772357723577
+  },
+  "TF-IDF|DNN": {
+   "acc_all": 94.60011507479862,
+   "acc_nonoverlap": 94.55740398439104,
+   "f1_nonoverlap": 73.71404279438855
+  }
+ }
+}
